@@ -1,9 +1,9 @@
 #  不迷路！
 
-###  【最新】 ：https://nc.ncss977.com:23569
-###  【最新】 ：https://nc.ncss998.com:23569
+###  【最新】 ：https://nc.ncss988.com:23569
+###  【最新】 ：https://nc.ncss250.com:23569
 
-### 地址发布：https://ncfb311.com
+### 地址发布：https://ncfb312.com
 ### 稳稳线路 :  https://198.2.225.121:30100/
 
 #### __邮箱: nengcao@mail.com （发送任意内容获取最新地址）__
