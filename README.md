@@ -1,7 +1,7 @@
 #  不迷路！
 
-###  【最新】 ：https://nc.ncbb09.com:23569
-###  【最新】 ：https://nc.ncbb21.com:23569
+###  【最新】 ：https://nc.ncbb22.com:23569
+###  【最新】 ：https://nc.ncbb23.com:23569
 
 ### 地址发布：https://ncfb316.com
 ### 稳稳线路 :  https://198.2.225.121:30100/
